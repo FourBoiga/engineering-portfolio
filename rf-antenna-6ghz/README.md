@@ -28,6 +28,8 @@ No longer an accurate budget due to realizations in the cost of rf parts, has no
 
 - openEMS (electromagnetic simulation)
 - KiCad (PCB design)
+- Sonnet (electromagnetic simulation)
+- Ansys (electromagnetic simulation)
 
 ---
 
