@@ -51,5 +51,5 @@ Two weeks into testing the V2 stackup using **OpenEMS**, a fundamental algorithm
 ### Phase 3: The Sonnet Lite Bottleneck (Month 5)
 Seeking a solver better suited for planar circuits, the project transitioned to **Sonnet Lite**, a high-precision Method of Moments (MoM) planar EM simulator. This frequency-domain approach natively sidesteps the transient ringing issues found in FDTD. After a month spent mastering the geometry editor, port calibration, and boundary constraints, the design struck a licensing wall: the complex layout geometry and matrix sizes required for this filter exceeded the memory limits enforced by the Sonnet Lite license.
 
-### Current Status
-The project is actively undergoing evaluation for a new EM simulation platform capable of handling dense, high-Q microstrip features without restrictive cell capping or transient convergence failures.
+### Update
+After having emailed multiple professors on if they have any suggestions for simulation software, I have come to the conclusion that Ansys is my best path forward. I am currenctly working with a friend that has access to an Ansys account on simulating the filter.
