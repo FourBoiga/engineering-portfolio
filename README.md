@@ -72,7 +72,7 @@ Key highlights:
 
 * Implements the RV32I base integer instruction set
 * Designed using a pipelined architecture with hazard detection and forwarding paths
-* Developed and verified using Verilog/SystemVerilog simulation environments
+* Planned to be written onto an FPGA with Verilog/SystemVerilog
 * Demonstrates advanced understanding of computer microarchitecture, instruction decoding, and memory interfaces
 
 → [View Project](32bit-riscv-cpu/README.md)
